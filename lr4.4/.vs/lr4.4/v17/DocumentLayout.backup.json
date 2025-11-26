@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\data\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\data\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\lr4.4.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\lr4.4.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|c:\\users\\acer\\desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D93C16FE-04B9-459B-8653-EF8FD367CDD3}|lr4.4\\lr4.4.csproj|solutionrelative:lr4.4\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "lr4.4.http",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\lr4.4.http",
+              "RelativeDocumentMoniker": "lr4.4\\lr4.4.http",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\lr4.4.http",
+              "RelativeToolTip": "lr4.4\\lr4.4.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-20T08:38:04.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Services\\IStudentService.cs",
+              "RelativeDocumentMoniker": "lr4.4\\Services\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Services\\IStudentService.cs",
+              "RelativeToolTip": "lr4.4\\Services\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:48:43.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "lr4.4\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Services\\StudentService.cs",
+              "RelativeToolTip": "lr4.4\\Services\\StudentService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:48:57.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Program.cs",
+              "RelativeDocumentMoniker": "lr4.4\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Program.cs",
+              "RelativeToolTip": "lr4.4\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:46:48.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "lr4.4\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "lr4.4\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:50:15.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "lr4.4\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "lr4.4\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:48:00.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "lr4.4\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "lr4.4\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:47:23.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "lr4.4\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Models\\Student.cs",
+              "RelativeToolTip": "lr4.4\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:45:18.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\appsettings.json",
+              "RelativeDocumentMoniker": "lr4.4\\appsettings.json",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\appsettings.json",
+              "RelativeToolTip": "lr4.4\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T08:42:19.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MongoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Data\\MongoDbContext.cs",
+              "RelativeDocumentMoniker": "lr4.4\\Data\\MongoDbContext.cs",
+              "ToolTip": "C:\\Users\\Acer\\Desktop\\mia\\lr4.4\\lr4.4\\lr4.4\\Data\\MongoDbContext.cs",
+              "RelativeToolTip": "lr4.4\\Data\\MongoDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:46:18.205Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
